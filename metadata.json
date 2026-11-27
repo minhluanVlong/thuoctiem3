@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Thuốc Tiêm & Đối Chiếu Y Lệnh",
+  "description": "Ứng dụng hỗ trợ điều dưỡng lâm sàng tự động lập Sổ Thuốc Tiêm (Khu 1, Khu 2) chuẩn in A4 ngang và đối chiếu soát sót y lệnh từ 2 file Excel VNPT-HIS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
